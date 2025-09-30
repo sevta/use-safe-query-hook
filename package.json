@@ -1,0 +1,40 @@
+{
+  "name": "use-safe-query-hook",
+  "version": "1.0.1",
+  "description": "A type-safe React hook for data fetching with loading and error states",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "npx tsc src/index.ts --declaration --outDir dist --jsx react-jsx --target es5 --module commonjs --lib dom,es6 --esModuleInterop --skipLibCheck --strict false",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": [
+    "react",
+    "hook",
+    "data-fetching",
+    "typescript",
+    "query",
+    "async"
+  ],
+  "author": "Septa <sevtasaputra@gmail.com>",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "react-dom": ">=16.8.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.25",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "typescript": "^5.9.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sevta/use-safe-query-hook"
+  },
+  "homepage": "https://github.com/sevta/use-safe-query-hook#readme",
+  "bugs": {
+    "url": "https://github.com/sevta/use-safe-query-hook/issues"
+  }
+}
